@@ -2,4 +2,7 @@ Welcome to the vulcanmcoy wiki!
 
 #Interesting Links
 
+word2vec explained paper: https://arxiv.org/abs/1411.2738
+word2vec explained wevi: https://ronxin.github.io/wevi
+
 med2vec: https://www.youtube.com/watch?v=UR_f2rmMJkk
