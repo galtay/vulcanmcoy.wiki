@@ -2,6 +2,8 @@ Welcome to the vulcanmcoy wiki!
 
 #Interesting Links
 
+Building the graph of medicine: http://www.nature.com/articles/sdata201432#data-records
+
 Unified Medical Language System: https://www.nlm.nih.gov/research/umls
 
 NYU Clinical Learning Group: http://clinicalml.org
