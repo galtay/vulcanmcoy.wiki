@@ -4,6 +4,8 @@ Welcome to the vulcanmcoy wiki!
 
 NYU Clinical Learning Group: http://clinicalml.org
 
+word2vec radim blog post: https://rare-technologies.com/word2vec-tutorial
+
 word2vec explained paper: https://arxiv.org/abs/1411.2738
 
 word2vec explained wevi: https://ronxin.github.io/wevi
