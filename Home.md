@@ -2,6 +2,8 @@ Welcome to the vulcanmcoy wiki!
 
 #Interesting Links
 
+Unified Medical Language System: https://www.nlm.nih.gov/research/umls
+
 NYU Clinical Learning Group: http://clinicalml.org
 
 word2vec radim blog post: https://rare-technologies.com/word2vec-tutorial
