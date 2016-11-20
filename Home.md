@@ -2,7 +2,7 @@ Welcome to the vulcanmcoy wiki!
 
 #Interesting Links
 
-Building the graph of medicine: http://www.nature.com/articles/sdata201432#data-records
+Building the graph of medicine: http://www.nature.com/articles/sdata201432
 
 Unified Medical Language System: https://www.nlm.nih.gov/research/umls
 
